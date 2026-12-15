@@ -25,10 +25,13 @@ configured — no second login, no separate provider, no duplicated model catalo
 For OpenCode v2 (tested on 2.5.1).
 
 ```bash
-opencode plugin add opencode-vibe-attribution
+opencode plugin add opencode-vibe-attribution@latest
 # or, straight from the repository
-opencode plugin add github:Randomblock1/opencode-vibe-attribution
+opencode plugin add github:Randomblock1/opencode-vibe-attribution#main
 ```
+
+Written this way, OpenCode installs new versions on its own. Leave off `@latest` or `#main`
+to stay on what was installed until you run `opencode plugin update`.
 
 Mistral models keep working as they are: the plugin rewrites the `mistral` provider's
 requests in place, whatever you authenticate it with. A provider with another id is
@@ -73,8 +76,7 @@ prompt_cache_key            removed; Vibe never sends one
 ```
 
 The metadata keys are listed in the order Vibe serializes them. Field names, order and
-values are held to requests recorded from the Vibe 3.2.3 CLI (see
-[Checking against Vibe](#checking-against-vibe)).
+values are held to requests recorded from the Vibe 3.2.3 CLI.
 
 ## Commands
 
@@ -100,7 +102,7 @@ opencode api POST /api/rpc/vibe-attribution/set -d '{"input":{"enabled":false}}'
 {
   "plugins": [
     {
-      "package": "opencode-vibe-attribution",
+      "package": "opencode-vibe-attribution@latest",
       "options": { "version": "3.2.3", "providers": ["my-mistral-proxy"], "debug": true }
     }
   ]
@@ -144,19 +146,3 @@ service usually outlives the shell that started it, so prefer the options.
   call does not run session hooks, so those requests stay unattributed.
 - The client behind a session: the server cannot tell a TUI session from an
   `opencode run` or ACP one, so `entrypoint` is one setting for all of them.
-
-## Checking against Vibe
-
-`npm test` includes a differential test that holds the plugin to requests recorded from the
-Vibe CLI ([test/differential/vibe.json](test/differential/vibe.json)): header names, the
-User-Agent, the body's fields, and the metadata's keys, order and values, for an agent
-request, a title request and a headless run. After a Vibe update, record again and see what
-moved:
-
-```bash
-npm run diff:capture   # runs the installed `vibe` against a local stand-in for the API
-npm test
-```
-
-The capture gives Vibe a temporary home and a placeholder key, so your configuration is
-not touched and nothing reaches Mistral.
