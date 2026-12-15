@@ -1,0 +1,154 @@
+{
+  "version": "3.2.3",
+  "capturedAt": "2026-12-15",
+  "host": {
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "requests": {
+    "programmatic": {
+      "headers": [
+        "host",
+        "accept-encoding",
+        "connection",
+        "authorization",
+        "accept",
+        "user-agent",
+        "content-type",
+        "x-affinity",
+        "content-length"
+      ],
+      "userAgent": "mistral-client-python/Mistral-Vibe/3.2.3",
+      "accept": "text/event-stream",
+      "affinity": "session_id",
+      "bodyKeys": [
+        "model",
+        "messages",
+        "temperature",
+        "stream",
+        "metadata",
+        "tools",
+        "parallel_tool_calls",
+        "reasoning_effort"
+      ],
+      "body": {
+        "model": "mistral-large-4-0",
+        "temperature": 1,
+        "stream": true,
+        "metadata": {
+          "agent_entrypoint": "programmatic",
+          "agent_version": "3.2.3",
+          "client_name": "vibe_programmatic",
+          "client_version": "3.2.3",
+          "os": "linux",
+          "arch": "x86_64",
+          "os_version": "45",
+          "version": "3.2.3",
+          "terminal_emulator": "unknown",
+          "session_id": "f03077b3-00ca-cf68-55b9-5272f8f964b1",
+          "call_type": "main_call",
+          "call_source": "vibe_code",
+          "host_kind": "local",
+          "message_id": "user-turn-ef8fd49a3330169ab935194373c65763-1"
+        },
+        "parallel_tool_calls": true,
+        "reasoning_effort": "high"
+      }
+    },
+    "cli": {
+      "headers": [
+        "host",
+        "accept-encoding",
+        "connection",
+        "authorization",
+        "accept",
+        "user-agent",
+        "content-type",
+        "x-affinity",
+        "content-length"
+      ],
+      "userAgent": "mistral-client-python/Mistral-Vibe/3.2.3",
+      "accept": "text/event-stream",
+      "affinity": "session_id",
+      "bodyKeys": [
+        "model",
+        "messages",
+        "temperature",
+        "stream",
+        "metadata",
+        "tools",
+        "parallel_tool_calls",
+        "reasoning_effort"
+      ],
+      "body": {
+        "model": "mistral-large-4-0",
+        "temperature": 1,
+        "stream": true,
+        "metadata": {
+          "agent_entrypoint": "cli",
+          "agent_version": "3.2.3",
+          "client_name": "vibe_rs",
+          "client_version": "3.2.3",
+          "os": "linux",
+          "arch": "x86_64",
+          "os_version": "45",
+          "version": "3.2.3",
+          "terminal_emulator": "unknown",
+          "session_id": "5c57321d-e1a9-2f72-eb08-338ab50260da",
+          "call_type": "main_call",
+          "call_source": "vibe_code",
+          "host_kind": "local",
+          "message_id": "rs-18f158b6e2a0f4a4"
+        },
+        "parallel_tool_calls": true,
+        "reasoning_effort": "high"
+      }
+    },
+    "title": {
+      "headers": [
+        "host",
+        "accept-encoding",
+        "connection",
+        "authorization",
+        "accept",
+        "user-agent",
+        "content-type",
+        "content-length"
+      ],
+      "userAgent": "mistral-client-python/3.5.0",
+      "accept": "text/event-stream",
+      "affinity": "none",
+      "bodyKeys": [
+        "model",
+        "messages",
+        "temperature",
+        "max_tokens",
+        "stream",
+        "metadata",
+        "reasoning_effort"
+      ],
+      "body": {
+        "model": "mistral-large-4-0",
+        "temperature": 1,
+        "max_tokens": 1024,
+        "stream": true,
+        "metadata": {
+          "agent_entrypoint": "cli",
+          "agent_version": "3.2.3",
+          "client_name": "vibe_rs",
+          "client_version": "3.2.3",
+          "os": "linux",
+          "arch": "x86_64",
+          "os_version": "45",
+          "version": "3.2.3",
+          "terminal_emulator": "unknown",
+          "session_id": "5c57321d-e1a9-2f72-eb08-338ab50260da",
+          "call_type": "title_generation",
+          "call_source": "vibe_code",
+          "host_kind": "local"
+        },
+        "reasoning_effort": "high"
+      }
+    }
+  }
+}

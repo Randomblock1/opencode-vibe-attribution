@@ -1,0 +1,48 @@
+{
+  "name": "opencode-vibe-attribution",
+  "version": "0.2.0",
+  "description": "Attribute OpenCode's Mistral requests to your Vibe plan, the way Vibe does",
+  "type": "module",
+  "license": "MIT",
+  "author": "Randomblock1",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "mistral",
+    "vibe",
+    "subscription",
+    "billing"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts",
+    "./rpc": "./src/rpc.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/Randomblock1/opencode-vibe-attribution#readme",
+  "bugs": {
+    "url": "https://github.com/Randomblock1/opencode-vibe-attribution/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Randomblock1/opencode-vibe-attribution.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "diff:capture": "node test/differential/capture-vibe.mjs"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "^2.5.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.5.0",
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}
